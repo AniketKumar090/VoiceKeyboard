@@ -6,14 +6,87 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		883E49692E5FC84B00D24FF3 /* VoiceKeyboardExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 883E49622E5FC84B00D24FF3 /* VoiceKeyboardExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		883E49672E5FC84B00D24FF3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 883E49422E5FC7D100D24FF3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 883E49612E5FC84B00D24FF3;
+			remoteInfo = VoiceKeyboardExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		883E496E2E5FC84B00D24FF3 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				883E49692E5FC84B00D24FF3 /* VoiceKeyboardExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		883E494A2E5FC7D100D24FF3 /* VoiceKeyboard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VoiceKeyboard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		883E49622E5FC84B00D24FF3 /* VoiceKeyboardExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = VoiceKeyboardExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		883E496A2E5FC84B00D24FF3 /* Exceptions for "VoiceKeyboardExtension" folder in "VoiceKeyboardExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 883E49612E5FC84B00D24FF3 /* VoiceKeyboardExtension */;
+		};
+		883E49742E5FC96000D24FF3 /* Exceptions for "Shared" folder in "VoiceKeyboardExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Constants.swift,
+				SharedDataManager.swift,
+			);
+			target = 883E49612E5FC84B00D24FF3 /* VoiceKeyboardExtension */;
+		};
+		883E49812E5FD72500D24FF3 /* Exceptions for "VoiceKeyboard" folder in "VoiceKeyboard" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 883E49492E5FC7D100D24FF3 /* VoiceKeyboard */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		883E494C2E5FC7D100D24FF3 /* VoiceKeyboard */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				883E49812E5FD72500D24FF3 /* Exceptions for "VoiceKeyboard" folder in "VoiceKeyboard" target */,
+			);
 			path = VoiceKeyboard;
+			sourceTree = "<group>";
+		};
+		883E495B2E5FC7F400D24FF3 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				883E49742E5FC96000D24FF3 /* Exceptions for "Shared" folder in "VoiceKeyboardExtension" target */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		883E49632E5FC84B00D24FF3 /* VoiceKeyboardExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				883E496A2E5FC84B00D24FF3 /* Exceptions for "VoiceKeyboardExtension" folder in "VoiceKeyboardExtension" target */,
+			);
+			path = VoiceKeyboardExtension;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,13 +99,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		883E495F2E5FC84B00D24FF3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		883E49412E5FC7D100D24FF3 = {
 			isa = PBXGroup;
 			children = (
+				883E495B2E5FC7F400D24FF3 /* Shared */,
 				883E494C2E5FC7D100D24FF3 /* VoiceKeyboard */,
+				883E49632E5FC84B00D24FF3 /* VoiceKeyboardExtension */,
 				883E494B2E5FC7D100D24FF3 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +123,7 @@
 			isa = PBXGroup;
 			children = (
 				883E494A2E5FC7D100D24FF3 /* VoiceKeyboard.app */,
+				883E49622E5FC84B00D24FF3 /* VoiceKeyboardExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -55,13 +138,16 @@
 				883E49462E5FC7D100D24FF3 /* Sources */,
 				883E49472E5FC7D100D24FF3 /* Frameworks */,
 				883E49482E5FC7D100D24FF3 /* Resources */,
+				883E496E2E5FC84B00D24FF3 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				883E49682E5FC84B00D24FF3 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				883E494C2E5FC7D100D24FF3 /* VoiceKeyboard */,
+				883E495B2E5FC7F400D24FF3 /* Shared */,
 			);
 			name = VoiceKeyboard;
 			packageProductDependencies = (
@@ -69,6 +155,28 @@
 			productName = VoiceKeyboard;
 			productReference = 883E494A2E5FC7D100D24FF3 /* VoiceKeyboard.app */;
 			productType = "com.apple.product-type.application";
+		};
+		883E49612E5FC84B00D24FF3 /* VoiceKeyboardExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 883E496B2E5FC84B00D24FF3 /* Build configuration list for PBXNativeTarget "VoiceKeyboardExtension" */;
+			buildPhases = (
+				883E495E2E5FC84B00D24FF3 /* Sources */,
+				883E495F2E5FC84B00D24FF3 /* Frameworks */,
+				883E49602E5FC84B00D24FF3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				883E49632E5FC84B00D24FF3 /* VoiceKeyboardExtension */,
+			);
+			name = VoiceKeyboardExtension;
+			packageProductDependencies = (
+			);
+			productName = VoiceKeyboardExtension;
+			productReference = 883E49622E5FC84B00D24FF3 /* VoiceKeyboardExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +189,9 @@
 				LastUpgradeCheck = 1610;
 				TargetAttributes = {
 					883E49492E5FC7D100D24FF3 = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					883E49612E5FC84B00D24FF3 = {
 						CreatedOnToolsVersion = 16.1;
 					};
 				};
@@ -100,12 +211,20 @@
 			projectRoot = "";
 			targets = (
 				883E49492E5FC7D100D24FF3 /* VoiceKeyboard */,
+				883E49612E5FC84B00D24FF3 /* VoiceKeyboardExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		883E49482E5FC7D100D24FF3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		883E49602E5FC84B00D24FF3 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +241,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		883E495E2E5FC84B00D24FF3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		883E49682E5FC84B00D24FF3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 883E49612E5FC84B00D24FF3 /* VoiceKeyboardExtension */;
+			targetProxy = 883E49672E5FC84B00D24FF3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		883E49562E5FC7D300D24FF3 /* Debug */ = {
@@ -249,12 +383,16 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = VoiceKeyboard/VoiceKeyboard.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"VoiceKeyboard/Preview Content\"";
 				DEVELOPMENT_TEAM = B67LY5435D;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VoiceKeyboard/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs microphone access for voice-to-text functionality";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "This app needs speech access for voice-to-text functionality";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -278,12 +416,16 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = VoiceKeyboard/VoiceKeyboard.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"VoiceKeyboard/Preview Content\"";
 				DEVELOPMENT_TEAM = B67LY5435D;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VoiceKeyboard/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs microphone access for voice-to-text functionality";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "This app needs speech access for voice-to-text functionality";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -296,6 +438,58 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.Aniket.kumar.VoiceKeyboard;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		883E496C2E5FC84B00D24FF3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = VoiceKeyboardExtension/VoiceKeyboardExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B67LY5435D;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VoiceKeyboardExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = VoiceKeyboardExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Aniket.kumar.VoiceKeyboard.VoiceKeyboardExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		883E496D2E5FC84B00D24FF3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = VoiceKeyboardExtension/VoiceKeyboardExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B67LY5435D;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VoiceKeyboardExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = VoiceKeyboardExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Aniket.kumar.VoiceKeyboard.VoiceKeyboardExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -319,6 +513,15 @@
 			buildConfigurations = (
 				883E49592E5FC7D300D24FF3 /* Debug */,
 				883E495A2E5FC7D300D24FF3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		883E496B2E5FC84B00D24FF3 /* Build configuration list for PBXNativeTarget "VoiceKeyboardExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				883E496C2E5FC84B00D24FF3 /* Debug */,
+				883E496D2E5FC84B00D24FF3 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
